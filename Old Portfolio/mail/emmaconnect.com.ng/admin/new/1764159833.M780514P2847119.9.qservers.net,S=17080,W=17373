@@ -1,0 +1,293 @@
+Return-Path: <0100019ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000@amazonses.com>
+Delivered-To: admin@emmaconnect.com.ng
+Received: from 9.qservers.net
+	by 9.qservers.net with LMTP
+	id cOfzLFnxJmmPcSsA9O+Duw
+	(envelope-from <0100019ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000@amazonses.com>)
+	for <admin@emmaconnect.com.ng>; Wed, 26 Nov 2025 13:23:53 +0100
+Return-path: <0100019ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000@amazonses.com>
+Envelope-to: admin@emmaconnect.com.ng
+Delivery-date: Wed, 26 Nov 2025 13:23:53 +0100
+Received: from [127.0.0.1] (port=42976 helo=a48-103.smtp-out.amazonses.com - 54.240.48.103 -)
+	by 9.qservers.net with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.2)
+	(envelope-from <0100019ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000@amazonses.com>)
+	id 1vOEYe-0000000Bx32-1whn
+	for admin@emmaconnect.com.ng;
+	Wed, 26 Nov 2025 13:23:53 +0100
+X-Assp-ID: 9.qservers.net id-59826-03323
+X-Assp-Session: 7F872FEFA078 (mail 1)
+X-Assp-Envelope-From: 0100019ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000@amazonses.com
+X-Assp-Intended-For: admin@emmaconnect.com.ng
+X-Assp-Original-Subject: =?UTF-8?Q?=F0=9F=8E=89_ETOCWP_Mega_Sale_+_Free_Omni_Review_for_Early_User?=
+	=?UTF-8?Q?s?=
+X-Assp-Version: 2.8.2(24291) on 9.qservers.net
+X-Assp-Client-TLS: yes
+X-Assp-Server-TLS: yes
+X-Assp-Message-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-IP-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-Delay: not delayed (gripvalue low: 0.02); 26 Nov 2025 13:23:46
+	 +0100
+X-Assp-Message-Score: -7 (54.240.48.0 in griplist (0.02))
+X-ASSP-DKIMidentity: @amazonses.com
+X-Assp-Message-Score: -2 (DKIM pass)
+X-Assp-Message-Score: -1 (SPF pass)
+X-Assp-IP-Score: -1 (SPF pass)
+X-Original-Authentication-Results: 9.qservers.net; dkim=pass; spf=pass;
+	 dmarc=pass
+X-Assp-Re-whiteSenderBaseRE: amazonses.com
+X-Assp-Message-Score: -16 (White Domain 'amazonses.com')
+X-Assp-IP-Score: -15 (White Domain 'amazonses.com')
+X-Assp-Message-Score: 9 (DNSBL: failed, 54.240.48.103 listed in bl.0spam.org
+	 hostkarma.junkemailfilter.com)
+X-Assp-IP-Score: 9 (DNSBL: failed, 54.240.48.103 listed in bl.0spam.org
+	 hostkarma.junkemailfilter.com)
+X-Assp-DNSBL: failed, 54.240.48.103 listed in (bl.0spam.org<-127.0.0.1;
+	 hostkarma.junkemailfilter.com<-127.0.1.3)
+X-Assp-Message-Score: 43 (Bayesian Probability: 1.00000)
+X-Assp-IP-Score: 43 (Bayesian Probability: 1.00000)
+X-Assp-Spam-Level: *****
+X-Assp-DKIM: verified-OK
+Received: from a48-103.smtp-out.amazonses.com ([54.240.48.103]
+	 helo=a48-103.smtp-out.amazonses.com) by 9.qservers.net with SMTPS(TLSv1_3
+	 TLS_AES_256_GCM_SHA384) (2.8.2); 26 Nov 2025 13:23:46 +0100
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=6gbrjpgwjskckoa6a5zn6fwqkn67xbtw; d=amazonses.com; t=1764159828;
+	h=Date:To:From:Reply-To:Subject:Message-ID:List-Unsubscribe:MIME-Version:Content-Type:Content-Transfer-Encoding:Feedback-ID;
+	bh=RvO8Oymv4bI9PvDG50Sr891Xx/8w2iDfyC0auiRPX7Y=;
+	b=Epg45JP91dX+pB4AUkeyZMmH4iHurk+phN6JwCLHiUb0uTOVi+Gr0Z5XQEV0yJpx
+	OeQ99ABI+8qo80VaDsXFi+exSb+dzSSfOT6AY84bANsMyK8qZrki+s0MZ1mevKvID7k
+	upNUsN07vHaISfNFHvcKYCJVRuhpYDY36Bej+LcQ=
+Date: Wed, 26 Nov 2025 12:23:47 +0000
+To: admin <admin@emmaconnect.com.ng>
+From: Easy TOC - Magazine3 <ahmed@magazine3.com>
+Reply-To: Easy TOC - Magazine3 <support@magazine3.in>
+Subject: =?UTF-8?Q?=F0=9F=8E=89_ETOCWP_Mega_Sale_+_Free_Omni_Review_for_Early_User?=
+ =?UTF-8?Q?s?=
+Message-ID: <0100019ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000@email.amazonses.com>
+X-Mailer: Sendy (https://sendy.co)
+List-Unsubscribe: <https://mail.magazine3.company/unsubscribe/FKxnFMs08IgxrBHKM71XnYLC6WxmAJjU8924doOkvyPVE/oog6g892G74U6DaVZsLVcviQ/w892kqDE43Ju4IhR7Wb9wQ763A>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Feedback-ID: ::1.us-east-1.J9EDXBa6f68j7iK8OzSK2oRgXHPW/PNiCnsD6tGlJYw=:AmazonSES
+X-SES-Outgoing: 2025.11.26-54.240.48.103
+
+<html>
+<head>
+=09<title></title>
+=09<script bis_use=3D"true" charset=3D"utf-8" data-bis-config=3D"["facebook=
+.com/","twitter.com/","youtube-nocookie.com/embed/","//vk.com/","//www.vk.c=
+om/","linkedin.com/","//www.linkedin.com/","//instagram.com/","//www.instag=
+ram.com/","//www.google.com/recaptcha/api2/","//hangouts.google.com/webchat=
+/","//www.google.com/calendar/","//www.google.com/maps/embed","spotify.com/=
+","soundcloud.com/","//player.vimeo.com/","//disqus.com/","//tgwidget.com/"=
+,"//js.driftt.com/","friends2follow.com","/widget","login","//video.bigmir.=
+net/","blogger.com","//smartlock.google.com/","//keep.google.com/","/web.to=
+lstoycomments.com/","moz-extension://","chrome-extension://","/auth/","//an=
+alytics.google.com/","adclarity.com","paddle.com/checkout","hcaptcha.com","=
+recaptcha.net","2captcha.com","accounts.google.com","www.google.com/shoppin=
+g/customerreviews","buy.tinypass.com","gstatic.com","secureir.ebaystatic.co=
+m","docs.google.com","contacts.google.com","github.com","mail.google.com","=
+chat.google.com","audio.xpleer.com","keepa.com","static.xx.fbcdn.net","sas.=
+selleramp.com","1plus1.video","console.googletagservices.com","//lnkd.demde=
+x.net/","//radar.cedexis.com/","//li.protechts.net/","challenges.cloudflare=
+.com/","ogs.google.com"]" src=3D"chrome-extension://eppiocemhmnlbhjplcgkofc=
+iiegomcon/executors/traffic.js" type=3D"text/javascript"></script><script b=
+is_use=3D"true" charset=3D"utf-8" data-bis-config=3D"["facebook.com/","twit=
+ter.com/","youtube-nocookie.com/embed/","//vk.com/","//www.vk.com/","linked=
+in.com/","//www.linkedin.com/","//instagram.com/","//www.instagram.com/","/=
+/www.google.com/recaptcha/api2/","//hangouts.google.com/webchat/","//www.go=
+ogle.com/calendar/","//www.google.com/maps/embed","spotify.com/","soundclou=
+d.com/","//player.vimeo.com/","//disqus.com/","//tgwidget.com/","//js.drift=
+t.com/","friends2follow.com","/widget","login","//video.bigmir.net/","blogg=
+er.com","//smartlock.google.com/","//keep.google.com/","/web.tolstoycomment=
+s.com/","moz-extension://","chrome-extension://","/auth/","//analytics.goog=
+le.com/","adclarity.com","paddle.com/checkout","hcaptcha.com","recaptcha.ne=
+t","2captcha.com","accounts.google.com","www.google.com/shopping/customerre=
+views","buy.tinypass.com","gstatic.com","secureir.ebaystatic.com","docs.goo=
+gle.com","contacts.google.com","github.com","mail.google.com","chat.google.=
+com","audio.xpleer.com","keepa.com","static.xx.fbcdn.net","sas.selleramp.co=
+m","1plus1.video","console.googletagservices.com","//lnkd.demdex.net/","//r=
+adar.cedexis.com/","//li.protechts.net/","challenges.cloudflare.com/","ogs.=
+google.com"]" src=3D"chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/ex=
+ecutors/traffic.js" type=3D"text/javascript"></script><script bis_use=3D"tr=
+ue" charset=3D"utf-8" data-bis-config=3D"["facebook.com/","twitter.com/","y=
+outube-nocookie.com/embed/","//vk.com/","//www.vk.com/","linkedin.com/","//=
+www.linkedin.com/","//instagram.com/","//www.instagram.com/","//www.google.=
+com/recaptcha/api2/","//hangouts.google.com/webchat/","//www.google.com/cal=
+endar/","//www.google.com/maps/embed","spotify.com/","soundcloud.com/","//p=
+layer.vimeo.com/","//disqus.com/","//tgwidget.com/","//js.driftt.com/","fri=
+ends2follow.com","/widget","login","//video.bigmir.net/","blogger.com","//s=
+martlock.google.com/","//keep.google.com/","/web.tolstoycomments.com/","moz=
+-extension://","chrome-extension://","/auth/","//analytics.google.com/","ad=
+clarity.com","paddle.com/checkout","hcaptcha.com","recaptcha.net","2captcha=
+.com","accounts.google.com","www.google.com/shopping/customerreviews","buy.=
+tinypass.com","gstatic.com","secureir.ebaystatic.com","docs.google.com","co=
+ntacts.google.com","github.com","mail.google.com","chat.google.com","audio.=
+xpleer.com","keepa.com","static.xx.fbcdn.net","sas.selleramp.com","1plus1.v=
+ideo","console.googletagservices.com","//lnkd.demdex.net/","//radar.cedexis=
+.com/","//li.protechts.net/","challenges.cloudflare.com/","ogs.google.com"]=
+" src=3D"chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/traf=
+fic.js" type=3D"text/javascript"></script><script bis_use=3D"true" charset=
+=3D"utf-8" data-bis-config=3D"["facebook.com/","twitter.com/","youtube-noco=
+okie.com/embed/","//vk.com/","//www.vk.com/","linkedin.com/","//www.linkedi=
+n.com/","//instagram.com/","//www.instagram.com/","//www.google.com/recaptc=
+ha/api2/","//hangouts.google.com/webchat/","//www.google.com/calendar/","//=
+www.google.com/maps/embed","spotify.com/","soundcloud.com/","//player.vimeo=
+.com/","//disqus.com/","//tgwidget.com/","//js.driftt.com/","friends2follow=
+.com","/widget","login","//video.bigmir.net/","blogger.com","//smartlock.go=
+ogle.com/","//keep.google.com/","/web.tolstoycomments.com/","moz-extension:=
+//","chrome-extension://","/auth/","//analytics.google.com/","adclarity.com=
+","paddle.com/checkout","hcaptcha.com","recaptcha.net","2captcha.com","acco=
+unts.google.com","www.google.com/shopping/customerreviews","buy.tinypass.co=
+m","gstatic.com","secureir.ebaystatic.com","docs.google.com","contacts.goog=
+le.com","github.com","mail.google.com","chat.google.com","audio.xpleer.com"=
+,"keepa.com","static.xx.fbcdn.net","sas.selleramp.com","1plus1.video","cons=
+ole.googletagservices.com","//lnkd.demdex.net/","//radar.cedexis.com/","//l=
+i.protechts.net/","challenges.cloudflare.com/","ogs.google.com"]" src=3D"ch=
+rome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/traffic.js" typ=
+e=3D"text/javascript"></script><script bis_use=3D"true" charset=3D"utf-8" d=
+ata-bis-config=3D"["facebook.com/","twitter.com/","youtube-nocookie.com/emb=
+ed/","//vk.com/","//www.vk.com/","linkedin.com/","//www.linkedin.com/","//i=
+nstagram.com/","//www.instagram.com/","//www.google.com/recaptcha/api2/","/=
+/hangouts.google.com/webchat/","//www.google.com/calendar/","//www.google.c=
+om/maps/embed","spotify.com/","soundcloud.com/","//player.vimeo.com/","//di=
+squs.com/","//tgwidget.com/","//js.driftt.com/","friends2follow.com","/widg=
+et","login","//video.bigmir.net/","blogger.com","//smartlock.google.com/","=
+//keep.google.com/","/web.tolstoycomments.com/","moz-extension://","chrome-=
+extension://","/auth/","//analytics.google.com/","adclarity.com","paddle.co=
+m/checkout","hcaptcha.com","recaptcha.net","2captcha.com","accounts.google.=
+com","www.google.com/shopping/customerreviews","buy.tinypass.com","gstatic.=
+com","secureir.ebaystatic.com","docs.google.com","contacts.google.com","git=
+hub.com","mail.google.com","chat.google.com","audio.xpleer.com","keepa.com"=
+,"static.xx.fbcdn.net","sas.selleramp.com","1plus1.video","console.googleta=
+gservices.com","//lnkd.demdex.net/","//radar.cedexis.com/","//li.protechts.=
+net/","challenges.cloudflare.com/","ogs.google.com"]" src=3D"chrome-extensi=
+on://eppiocemhmnlbhjplcgkofciiegomcon/executors/traffic.js" type=3D"text/ja=
+vascript"></script><script bis_use=3D"true" charset=3D"utf-8" data-bis-conf=
+ig=3D"["facebook.com/","twitter.com/","youtube-nocookie.com/embed/","//vk.c=
+om/","//www.vk.com/","linkedin.com/","//www.linkedin.com/","//instagram.com=
+/","//www.instagram.com/","//www.google.com/recaptcha/api2/","//hangouts.go=
+ogle.com/webchat/","//www.google.com/calendar/","//www.google.com/maps/embe=
+d","spotify.com/","soundcloud.com/","//player.vimeo.com/","//disqus.com/","=
+//tgwidget.com/","//js.driftt.com/","friends2follow.com","/widget","login",=
+"//video.bigmir.net/","blogger.com","//smartlock.google.com/","//keep.googl=
+e.com/","/web.tolstoycomments.com/","moz-extension://","chrome-extension://=
+","/auth/","//analytics.google.com/","adclarity.com","paddle.com/checkout",=
+"hcaptcha.com","recaptcha.net","2captcha.com","accounts.google.com","www.go=
+ogle.com/shopping/customerreviews","buy.tinypass.com","gstatic.com","secure=
+ir.ebaystatic.com","docs.google.com","contacts.google.com","github.com","ma=
+il.google.com","chat.google.com","audio.xpleer.com","keepa.com","static.xx.=
+fbcdn.net","sas.selleramp.com","1plus1.video","console.googletagservices.co=
+m","//lnkd.demdex.net/","//radar.cedexis.com/","//li.protechts.net/","chall=
+enges.cloudflare.com/","ogs.google.com"]" src=3D"chrome-extension://eppioce=
+mhmnlbhjplcgkofciiegomcon/executors/traffic.js" type=3D"text/javascript"></=
+script>
+=09<script bis_use=3D"true" charset=3D"utf-8" data-bis-config=3D"[&quot;fac=
+ebook.com/&quot;,&quot;twitter.com/&quot;,&quot;youtube-nocookie.com/embed/=
+&quot;,&quot;//vk.com/&quot;,&quot;//www.vk.com/&quot;,&quot;linkedin.com/&=
+quot;,&quot;//www.linkedin.com/&quot;,&quot;//instagram.com/&quot;,&quot;//=
+www.instagram.com/&quot;,&quot;//www.google.com/recaptcha/api2/&quot;,&quot=
+;//hangouts.google.com/webchat/&quot;,&quot;//www.google.com/calendar/&quot=
+;,&quot;//www.google.com/maps/embed&quot;,&quot;spotify.com/&quot;,&quot;so=
+undcloud.com/&quot;,&quot;//player.vimeo.com/&quot;,&quot;//disqus.com/&quo=
+t;,&quot;//tgwidget.com/&quot;,&quot;//js.driftt.com/&quot;,&quot;friends2f=
+ollow.com&quot;,&quot;/widget&quot;,&quot;login&quot;,&quot;//video.bigmir.=
+net/&quot;,&quot;blogger.com&quot;,&quot;//smartlock.google.com/&quot;,&quo=
+t;//keep.google.com/&quot;,&quot;/web.tolstoycomments.com/&quot;,&quot;moz-=
+extension://&quot;,&quot;chrome-extension://&quot;,&quot;/auth/&quot;,&quot=
+;//analytics.google.com/&quot;,&quot;adclarity.com&quot;,&quot;paddle.com/c=
+heckout&quot;,&quot;hcaptcha.com&quot;,&quot;recaptcha.net&quot;,&quot;2cap=
+tcha.com&quot;,&quot;accounts.google.com&quot;,&quot;www.google.com/shoppin=
+g/customerreviews&quot;,&quot;buy.tinypass.com&quot;,&quot;gstatic.com&quot=
+;,&quot;secureir.ebaystatic.com&quot;,&quot;docs.google.com&quot;,&quot;con=
+tacts.google.com&quot;,&quot;github.com&quot;,&quot;mail.google.com&quot;,&=
+quot;chat.google.com&quot;,&quot;audio.xpleer.com&quot;,&quot;keepa.com&quo=
+t;,&quot;static.xx.fbcdn.net&quot;,&quot;sas.selleramp.com&quot;,&quot;1plu=
+s1.video&quot;,&quot;console.googletagservices.com&quot;,&quot;//lnkd.demde=
+x.net/&quot;,&quot;//radar.cedexis.com/&quot;,&quot;//li.protechts.net/&quo=
+t;,&quot;challenges.cloudflare.com/&quot;,&quot;ogs.google.com&quot;]" src=
+=3D"chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/traffic.j=
+s" type=3D"text/javascript"></script>
+</head>
+<body bis_frame_id=3D"4373" bis_status=3D"ok">
+<p>Hi admin,</p>
+
+<p><br />
+<strong>=F0=9F=8E=89 1) 50% OFF &mdash; It&rsquo;s Live Now!</strong><br />
+<br />
+Great news! Our <strong>Black Friday&ndash;Cyber Monday Sale</strong> is li=
+ve, and you can now get <strong>50% OFF on ETOC (Easy Table of Content).</s=
+trong><br />
+<br />
+<strong>=F0=9F=91=89 Claim Your Discount: https://tocwp.com/bfcm-25/<br />
+&nbsp;Coupon: BFCM25</strong></p>
+
+<p><br />
+<span style=3D"font-size:18px;"><strong>Why Upgrade to ETOC Pro?</strong></=
+span></p>
+
+<ul>
+=09<li>Creates automatic table of contents for posts &amp; pages<br />
+=09&nbsp;</li>
+=09<li>Clean, customizable design<br />
+=09&nbsp;</li>
+=09<li>SEO-friendly anchor links<br />
+=09&nbsp;</li>
+=09<li>Smooth scrolling<br />
+=09&nbsp;</li>
+=09<li>Sticky TOC (Pro)<br />
+=09&nbsp;</li>
+=09<li>Lightweight &amp; fast<br />
+=09&nbsp;</li>
+=09<li>Works with all major page builders</li>
+</ul>
+
+<p><br />
+This is our <strong>biggest discount of the year</strong> &mdash; perfect t=
+ime to upgrade and enhance your website&rsquo;s navigation &amp; SEO.<br />
+<br />
+<strong>=F0=9F=91=89 Get 50% OFF Now: https://tocwp.com/bfcm-25/</strong></=
+p>
+
+<p><br />
+<strong>=F0=9F=9A=80 2) Introducing Omni Review &mdash; Completely FREE (Li=
+mited Time)</strong><br />
+<br />
+We&rsquo;ve launched <strong>Omni Review</strong>, a simple tool to collect=
+ and display reviews from multiple platforms in one place.</p>
+
+<p><strong>Why try it now?</strong></p>
+
+<ul>
+=09<li>It&rsquo;s <strong>100% free</strong> at the moment</li>
+=09<li>Integrated with <strong>5 Platform</strong> &mdash; Google, Facebook=
+, Amazon, Upskills and G2</li>
+=09<li>We will add <strong>new platforms on request</strong> &mdash; just t=
+ell us what you need</li>
+=09<li>Helps you build <strong>trust and social proof instantly</strong></l=
+i>
+=09<li>Easy to integrate anywhere</li>
+=09<li><strong>Wordpress &amp; Shopify plugins</strong> coming soon</li>
+</ul>
+
+<p><br />
+<strong>=F0=9F=91=89 Explore Omni Review: https://omnireview.site/</strong>=
+</p>
+
+<p>If you have any questions or need help choosing the right plan, just rep=
+ly &mdash; we&rsquo;re here for you.</p>
+
+<p><code><a href=3D"https://m3dx3j5j.r.us-east-1.awstrack.me/L0/https:%2F%2=
+Fmail.magazine3.company%2Funsubscribe%2FFKxnFMs08IgxrBHKM71XnYLC6WxmAJjU892=
+4doOkvyPVE%2Foog6g892G74U6DaVZsLVcviQ%2Fw892kqDE43Ju4IhR7Wb9wQ763A/1/010001=
+9ac01eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000/o7wmZvL0McHkNr3RPDEp=
+Ub6JUSQ=3D454" >Unsubscribe here</a></code></p>
+<img alt=3D"" src=3D"https://m3dx3j5j.r.us-east-1.awstrack.me/I0/0100019ac0=
+1eaf9c-59ce77c4-1747-4c10-a285-c5540d4bf045-000000/jkpj9od6CJICLIF8EDiMrSB0=
+P00=3D454" style=3D"display: none; width: 1px; height: 1px;">
+</body>
+</html>
+<img src=3D"https://mail.magazine3.company/t/w892kqDE43Ju4IhR7Wb9wQ763A/iOU=
+qFmqplN3uvvelWx9Syg" alt=3D"" style=3D"width:1px;height:1px;"/>

@@ -1,0 +1,231 @@
+Return-Path: <enyovwoe@myumanitoba.ca>
+Delivered-To: info@emmaconnect.com.ng
+Received: from 9.qservers.net
+	by 9.qservers.net with LMTP
+	id CEUsO8rPbGiZhiIA9O+Duw
+	(envelope-from <enyovwoe@myumanitoba.ca>)
+	for <info@emmaconnect.com.ng>; Tue, 08 Jul 2025 08:59:06 +0100
+Return-path: <enyovwoe@myumanitoba.ca>
+Envelope-to: info@emmaconnect.com.ng
+Delivery-date: Tue, 08 Jul 2025 08:59:06 +0100
+Received: from [127.0.0.1] (port=38614 helo=CAN01-YQB-obe.outbound.protection.outlook.com - 40.107.116.105 -)
+	by 9.qservers.net with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.2)
+	(envelope-from <enyovwoe@myumanitoba.ca>)
+	id 1uZ3Di-00000009WOl-3LVP
+	for info@emmaconnect.com.ng;
+	Tue, 08 Jul 2025 08:59:06 +0100
+X-Assp-ID: 9.qservers.net id-61515-03430
+X-Assp-Session: 7FEF27DCF940 (mail 1)
+X-Assp-Detected-RIP: 2603:10b6:b01:9:0:0:0:32
+X-Assp-Source-IP: 2603:10b6:b01:9:0:0:0:32
+X-Assp-Envelope-From: enyovwoe@myumanitoba.ca
+X-Assp-Intended-For: info@emmaconnect.com.ng
+X-Assp-Original-Subject: Fw: testing2
+X-Assp-Version: 2.8.2(24291) on 9.qservers.net
+X-Assp-Client-TLS: yes
+X-Assp-Server-TLS: yes
+X-Assp-Message-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-IP-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-Delay: not delayed (gripvalue low: 0.14); 8 Jul 2025 08:58:35
+	 +0100
+X-Assp-Message-Score: -4 (40.107.116.0 in griplist (0.14))
+X-ASSP-DKIMidentity: @myumanitoba.ca
+X-Assp-Message-Score: -2 (DKIM pass)
+X-Assp-Message-Score: -1 (SPF pass)
+X-Assp-IP-Score: -1 (SPF pass)
+X-Original-Authentication-Results: 9.qservers.net; dkim=pass; spf=pass;
+	 dmarc=pass
+X-Assp-Message-Score: 9 (DNSBL: failed, 40.107.116.105 listed in
+	 hostkarma.junkemailfilter.com)
+X-Assp-IP-Score: 9 (DNSBL: failed, 40.107.116.105 listed in hostkarma.junkemailfilter.com)
+X-Assp-DNSBL: failed, 40.107.116.105 listed in (hostkarma.junkemailfilter.com<-127.0.1.3)
+X-Assp-DKIM: verified-OK
+Received: from mail-yqbcan01on2105.outbound.protection.outlook.com
+	 ([40.107.116.105] helo=CAN01-YQB-obe.outbound.protection.outlook.com) by
+	 9.qservers.net with SMTPS(TLSv1_3 TLS_AES_256_GCM_SHA384) (2.8.2);
+	 8 Jul 2025 08:58:34 +0100
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=L2G6f8H4ziQeWfLHVtO0lUAGeasgfQzJe+JaiPrDTQLJ7TAno5OVHXugb2tgk1fEoc9ZVuc1s2DJxAaGQvDOzBIaM5CsY4SG8Ov3O564EKZ/dWmlx4/RJIM2j+7r+LzFLYXJ/uBvaAbQhYYaqTdgKshyV1HRdu6MCORuKyNKS/4URkSUiurvh6CekkCjrma7RW988Q4RtSNcTDTfuBMuo7EU/H2FNoV8F52ThxateqS73xyFsfYceYYZZEaO/+/g+/4TIaOMUXhnRGV1IT5rahUvIuraLS42HYNRc3D7TIyU3gmp1JeSwThBZ0iP4RN6bw35Hf+lqNoK4mbtOdbRBw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=DpLQ4t0AIFPamJhXrq+oL72xtwwM9prSYi2BKTCr8vI=;
+ b=VLU+k2+VmiLW4lqOSx938CWpiihxLnWcYUJe9uciN2hFOVTvohFkLwUBPoF7hF3KrilntRXTFl3TPdYT+jQRTbIXMyvixT3iOslh4PHrTenxL33Gd5t8SPTbSfRMWy04Ydfzkdo7xCkYFCl8OF36x5yF5XDixU4x3QmXriJIdVeZFPaxROPYmlgirkKalDT5or6Z69av0Hw2PwofmwnwJ1BThpdan8ol8y8W+5f4PQWDLOSSdV1NU968aVf1cKLsMFiGvJCzlzla9sdaJMz28nxKkkdj7AZT2rU+pXl4iB3K3wdsGK2t7uMmpDbljuW4/c7s3LAnMTWwfvW3mtC6MQ==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=pass
+ smtp.mailfrom=myumanitoba.ca; dmarc=pass action=none
+ header.from=myumanitoba.ca; dkim=pass header.d=myumanitoba.ca; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=myumanitoba.ca;
+ s=selector2;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=DpLQ4t0AIFPamJhXrq+oL72xtwwM9prSYi2BKTCr8vI=;
+ b=sIbmVJjGodboGNCOa4mHCbuFM2WnVpzlh+zn2U7qr58owaNNvT06V78ellF+3oFMmh+VWB9e7lchmCCs2yYedR2xKP52oK8KTM/iv1oU/U2gbYB1d/Cdb3ic28lFs1pC2jWLdZrF93Xj4qB18ELw796P7YpYe/vFB7Mg96MYndBCKXlH/dwvihZRZvVtHCTMcxjsmLOguA4iBfGg8MzLsAmOcDPq4As2mH0u4n00bFkOE9HzJOC8H+SAv0mDsMMTO3fHvZer3K7Xc+x/BU+0ctwopGRwzR/UR8/LJkaW3Z267pm0EAd7YzwO7yEpLClqx+0k4CsWpoOV6Nen9/W/oA==
+Received: from YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM (2603:10b6:b01:9::32)
+ by YT3PR01MB8899.CANPRD01.PROD.OUTLOOK.COM (2603:10b6:b01:7c::16) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.8901.27; Tue, 8 Jul
+ 2025 07:58:35 +0000
+Received: from YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM
+ ([fe80::4a5c:cca5:481e:8907]) by YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM
+ ([fe80::4a5c:cca5:481e:8907%5]) with mapi id 15.20.8901.023; Tue, 8 Jul 2025
+ 07:58:35 +0000
+From: Emmanuel Enyovwore <enyovwoe@myumanitoba.ca>
+To: "info@emmaconnect.com.ng" <info@emmaconnect.com.ng>,
+	"emiko15012@gmail.com" <emiko15012@gmail.com>
+Subject: Fw: testing2
+Thread-Topic: testing2
+Thread-Index: AQHb793GBLY8XBLEOUO5FSVZqazYXbQn3EbH
+Date: Tue, 8 Jul 2025 07:58:35 +0000
+Message-ID:
+ <YT1PR01MB38198FF581E6915EC2224905B24EA@YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM>
+References:
+ <YT1PR01MB3819D39A468D57FF267BFFC9B24EA@YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM>
+In-Reply-To:
+ <YT1PR01MB3819D39A468D57FF267BFFC9B24EA@YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Has-Attach:
+X-MS-TNEF-Correlator:
+msip_labels:
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=myumanitoba.ca;
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: YT1PR01MB3819:EE_|YT3PR01MB8899:EE_
+x-ms-office365-filtering-correlation-id: 3134256e-de31-4e6a-9ef0-08ddbdf53d8b
+x-ms-exchange-senderadcheck: 1
+x-ms-exchange-antispam-relay: 0
+x-microsoft-antispam:
+ BCL:0;ARA:13230040|1800799024|366016|376014|8096899003|38070700018|7053199007;
+x-microsoft-antispam-message-info:
+ =?us-ascii?Q?qom+aR4DPcWyiTbgUYjXcRPlEqAzQhe9qGxbZnpDpbe4NxqRkV0JKAtypvz0?=
+ =?us-ascii?Q?bDPh6Ge8NeDIAyAJZnwgpzh2BrmIpjmjsrYhw55DMVfPfkLohInRebjPqPM8?=
+ =?us-ascii?Q?7zY9BInKveuWNJcDhGJUrhDZtycnAdNMxPSKTP5hiBXzA2BiXKd7cSKhEaeZ?=
+ =?us-ascii?Q?GBjsUAtmKypBXZt88v7nE5I1u8lp2N10bXob01ai66YtPF0ponq3t7/yLDUu?=
+ =?us-ascii?Q?0mO+ak+T0AMMi/RALPFDqjn6xccdH2kuylx8eU/ftPwH6BujTbGSOWLSjlpf?=
+ =?us-ascii?Q?lW2q/lKZQi0Bjohw4/nvENbU8mJFgybF9fsLX7/W9ZOypxIXQR2KJvqE8W9J?=
+ =?us-ascii?Q?gWmR0rzDlsjKBXV142yyPr5abAtWi2D+LCl+7VSWQDZ3gICY/Ya14c2XTb2z?=
+ =?us-ascii?Q?P1ui4BQc29oirnNf1vcPsrsdY/RD031wua0RhfE1OJRjIsdppV6Jpzm3hzAH?=
+ =?us-ascii?Q?1b5SZoyKzP8wotiUE4BHOs6EqjuK9p6PQR2C5Hoc/ooIPYNUPKTRCkSup+Hb?=
+ =?us-ascii?Q?pvTD+w2/zGH32PvlW84B/oJ73LD+GvaPpK/rdorQ/DM2NLOBJQKTgyE7RyRJ?=
+ =?us-ascii?Q?SZ1px36JaOS0gS8GzPehzNpzfu3rfRnR84XCL60aH9dEjJTh8tAI9NA/8ftl?=
+ =?us-ascii?Q?FQ6Ox7zq56j8ryE/oeaE/GZz1psDTXnejH9pz5dtnCsoU823ZqsjHs0SeQtb?=
+ =?us-ascii?Q?pGncmL6dhVMjP9aFUY6idkwmJYQMrHy0b15Tp7K9w8K1wMyaD85SJky7ykOl?=
+ =?us-ascii?Q?UuT9bkX/ty0b6uqpPSH1gIAktor+kUc8UmVAOnSuE/3phrEVwJkVkiou1L/5?=
+ =?us-ascii?Q?zqkQINEa2ZkADwWtMSMxYO/6XJDVikPv/zGc3mQxnQkUpdIgEtNF00W5Kwy+?=
+ =?us-ascii?Q?c9VvDquQrydLx/bIa3q5Hlpeft1X8XlYAYSC5dLTNy4nhPRpJp/ueHjjdU47?=
+ =?us-ascii?Q?+RAWrXK2Hx9iVBm5S0raj7K8pOSjPuL2JXx/vw3qbVzNrBXCd8360I4BSU2K?=
+ =?us-ascii?Q?A+xbIoErd3vtXG4EStJzOrQLHpGEI1R2IChgJ4dvjZahSKCNLKs14e2qpel7?=
+ =?us-ascii?Q?F6dZtfRAE3J4fEcZV97tB9dAnulybavDQX/hn+BTrSWpUPwTtlzHHo8FW0Pk?=
+ =?us-ascii?Q?4NSy719NSMHTnbeHYkUhI0JI4bbH8uhFLgO//ZFTegRNt+kPBCk/ZPtQXWzg?=
+ =?us-ascii?Q?oGAstw6RYyf4AJR7ajdOP2Efp7Vdz02ghi8F+/iZMNlw6TzCatbIXN0/+a0T?=
+ =?us-ascii?Q?8yv9/Voh1XEJtU2I3vnTyrHicKPx+ZTnOz04XU46IoiikpDEK0XVhyn8Gkhy?=
+ =?us-ascii?Q?yoHebjSUkyvBgTTn4JyFly8xtgBk7sEwOEKok3OflwNjYi9QbJp/zNHEkZYi?=
+ =?us-ascii?Q?hd5uyqNHckOurtFOhRdgBPqoYCNUXcfT7MdX9K/znyWR/Yf7Lvl9+M+vJBi/?=
+ =?us-ascii?Q?Qsk3A/PiKCxurrdrY80o0NMnRlO5xT3TA84AT118AuqqZsx8pFAq4g=3D=3D?=
+x-forefront-antispam-report:
+ CIP:255.255.255.255;CTRY:;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM;PTR:;CAT:NONE;SFS:(13230040)(1800799024)(366016)(376014)(8096899003)(38070700018)(7053199007);DIR:OUT;SFP:1102;
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0:
+ =?us-ascii?Q?+QOAmTCMf2tp6oT9zJHK8fovv7N/F7E0fXRsHZcrr+Hw2rng0bHlvPIulOKy?=
+ =?us-ascii?Q?GC5s+3uxIp97a/cC0dyokaYs0RsPyx52jbcRa/8yg2g1ctHGKLcmkGkg1XmB?=
+ =?us-ascii?Q?P8dtM+azu5ASt3n49orC41F8WswN+OUVeyP5hJn9wN6ymlPGymkqGBymDrhR?=
+ =?us-ascii?Q?xsbs4vwNqaEpWG+BhEHorpKrUSsjDA5NXdF/q0M+HvpshEFHRX0ZihvxX3bc?=
+ =?us-ascii?Q?Clu0FYVNYI0WLxtqHGGYMxDdM8TKDijqE6p9IZL6pGwrIgXUlkx6pcjJuzdP?=
+ =?us-ascii?Q?t0x1XvR5WG5AJ0uN8fufnn1B7Cc3+ouZmphk0lUmpuOm28//ghVwqwAII0Kr?=
+ =?us-ascii?Q?d7fHF2evriMlTK9swiwY659vLn9Z3Ysns1kycEiUdKwmmii6fxSsrywzD1Tr?=
+ =?us-ascii?Q?JaIk+xGLEQ/rd05oSiaQvps18veaYIzuj7zpF1dtxHkr0IgyxrPUw88JUJLm?=
+ =?us-ascii?Q?zYkfKLdGqT3GvMKCOmSkwk9Yyq1kAZVBz6ts4k8Dqdb32bLsox7XFyWTCTcM?=
+ =?us-ascii?Q?y16xqhYIGRh9Ktzrua+NMR6NEWZWUL/DpfHYuDxycyDJuC/5G91IGfzNUSpX?=
+ =?us-ascii?Q?KQGoesyLE7YHzOX5vmfHZeIywGCuwtOVk9hkvgE34vXseIy14Hv/BR9ZXjwh?=
+ =?us-ascii?Q?YZi0+U6Mw2juyMO3+vQX4eWq0nCk80064T5oGo2kkQBSc2y4j8p4fXGkcH03?=
+ =?us-ascii?Q?S0pktCc5vUhPITFdRrOAHhlLl0RP5FUb4rNUxW4jUi/9vJ+ZZXAWiHfHOwAb?=
+ =?us-ascii?Q?CTtdvOpKdxegyWBwNbD5w8sTvbwd4MxFChZhG3cAh12G2He+QQPN1wRcR/3y?=
+ =?us-ascii?Q?oW/iaIjZDzAwOldAtTJl4nQQAZM6JpG470aOdc+zWQBea5ks3uMH1065gj0g?=
+ =?us-ascii?Q?9g9XNrr2jTFk6LGln0SpY5Hln0GY3qBe8gu4B9GUBGpBZdK1lvnW+seIQzs1?=
+ =?us-ascii?Q?WyqnED5fF/WF2X4mcioWsYJqFMhTWfvcVvk77zuZoO3uxKbgRZo9AuPNDjDa?=
+ =?us-ascii?Q?9KJ+NxGCigVNLv5dTbYIdvqNpwWCim09lP0F/u8PPOHEosqEN9v4EQn7idUV?=
+ =?us-ascii?Q?GZqbkrq1YEMhWR5hnIbiTOTPHhq7au9b0cys0HIkAP1zanpzC9EIIIBJ0z+U?=
+ =?us-ascii?Q?CUErDNuXMs3w0H5K5IsurqKFTD7327nAFMqvi6/+ckFHSoszc0zz3vpLF3eO?=
+ =?us-ascii?Q?T0Z//JqQMc018GeatcPNU7z5ogWnkRrVxvLcydKcl5/+P/sl84yyVduubNVi?=
+ =?us-ascii?Q?X2dX8I044LCw9Og/rUAJF7P6X4bdMbEGN7TyS/nA9e4T7c0iEFnQxEzxC77+?=
+ =?us-ascii?Q?7d45GZrqMwkiQp+3QE0cIGFzmC8slpa3EjuMwI68wK+rTRHj+z1A73XcqUgB?=
+ =?us-ascii?Q?l7DMYdA1ricdN6eakqeFRqeqOSQBa2vyAyp/WeN+ME6XO6q5dxNPTkqUp8dl?=
+ =?us-ascii?Q?mTPTkR/riOLV89gzsFqoiSDFzQ9nCSuzaDxIPWRlCYUwU4LUr50MfyoFLqrm?=
+ =?us-ascii?Q?1/FGVuEwcbbB0fCqfng0WCPJBW4ehJjeucaQWSHCIdRKGgqqcA74N+T5ppCr?=
+ =?us-ascii?Q?Fbm2pNFGDgjb62tGKJil1jk+YDpn86WIAmRKu/1D?=
+Content-Type: multipart/alternative;
+	boundary="_000_YT1PR01MB38198FF581E6915EC2224905B24EAYT1PR01MB3819CANP_"
+MIME-Version: 1.0
+X-OriginatorOrg: myumanitoba.ca
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: YT1PR01MB3819.CANPRD01.PROD.OUTLOOK.COM
+X-MS-Exchange-CrossTenant-Network-Message-Id: 3134256e-de31-4e6a-9ef0-08ddbdf53d8b
+X-MS-Exchange-CrossTenant-originalarrivaltime: 08 Jul 2025 07:58:35.3146
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 4f80dd0b-338c-4e4c-8a14-90446962f7b8
+X-MS-Exchange-CrossTenant-mailboxtype: HOSTED
+X-MS-Exchange-CrossTenant-userprincipalname: HD2TkYr3I1wtu1qmrgWIbZGcQlc4J0jaz6Ugew3pzZjX8iYXpZJwTbEwoyBqWikaMpoZ7CwcduqTAUCnZgZ8sQ==
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: YT3PR01MB8899
+
+--_000_YT1PR01MB38198FF581E6915EC2224905B24EAYT1PR01MB3819CANP_
+Content-Type: text/plain; charset="us-ascii"
+Content-Transfer-Encoding: quoted-printable
+
+
+________________________________
+From: Emmanuel Enyovwore <enyovwoe@myumanitoba.ca>
+Sent: Tuesday, July 8, 2025 8:56 AM
+To: info@emmaconnect.com.ng <info@emmaconnect.com.ng>; emiko15012@gmail.com=
+ <emiko15012@gmail.com>
+Subject: testing2
+
+howfar
+
+--_000_YT1PR01MB38198FF581E6915EC2224905B24EAYT1PR01MB3819CANP_
+Content-Type: text/html; charset="us-ascii"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dus-ascii"=
+>
+<style type=3D"text/css" style=3D"display:none;"> P {margin-top:0;margin-bo=
+ttom:0;} </style>
+</head>
+<body dir=3D"ltr">
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+<br>
+</div>
+<div id=3D"appendonsend"></div>
+<hr style=3D"display:inline-block;width:98%" tabindex=3D"-1">
+<div id=3D"divRplyFwdMsg" dir=3D"ltr"><font face=3D"Calibri, sans-serif" st=
+yle=3D"font-size:11pt" color=3D"#000000"><b>From:</b> Emmanuel Enyovwore &l=
+t;enyovwoe@myumanitoba.ca&gt;<br>
+<b>Sent:</b> Tuesday, July 8, 2025 8:56 AM<br>
+<b>To:</b> info@emmaconnect.com.ng &lt;info@emmaconnect.com.ng&gt;; emiko15=
+012@gmail.com &lt;emiko15012@gmail.com&gt;<br>
+<b>Subject:</b> testing2</font>
+<div>&nbsp;</div>
+</div>
+<style type=3D"text/css" style=3D"display:none">
+<!--
+p
+	{margin-top:0;
+	margin-bottom:0}
+-->
+</style>
+<div dir=3D"ltr">
+<div class=3D"x_elementToProof" style=3D"font-family:Aptos,Aptos_EmbeddedFo=
+nt,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:=
+rgb(0,0,0)">
+howfar</div>
+</div>
+</body>
+</html>
+
+--_000_YT1PR01MB38198FF581E6915EC2224905B24EAYT1PR01MB3819CANP_--

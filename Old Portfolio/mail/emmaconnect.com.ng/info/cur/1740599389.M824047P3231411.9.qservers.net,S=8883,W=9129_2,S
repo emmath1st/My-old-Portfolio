@@ -1,0 +1,246 @@
+Return-Path: <bounces+34110939-88da-info=emmaconnect.com.ng@em8939.getcleva.com>
+Delivered-To: info@emmaconnect.com.ng
+Received: from 9.qservers.net
+	by 9.qservers.net with LMTP
+	id UDPyL11wv2ezTjEA9O+Duw
+	(envelope-from <bounces+34110939-88da-info=emmaconnect.com.ng@em8939.getcleva.com>)
+	for <info@emmaconnect.com.ng>; Wed, 26 Feb 2025 20:49:49 +0100
+Return-path: <bounces+34110939-88da-info=emmaconnect.com.ng@em8939.getcleva.com>
+Envelope-to: info@emmaconnect.com.ng
+Delivery-date: Wed, 26 Feb 2025 20:49:49 +0100
+Received: from [127.0.0.1] (port=38880 helo=wfbtbkbf.outbound-mail.sendgrid.net - 159.183.177.191 -)
+	by 9.qservers.net with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.1)
+	(envelope-from <bounces+34110939-88da-info=emmaconnect.com.ng@em8939.getcleva.com>)
+	id 1tnNP8-0000000DYbx-2tKD
+	for info@emmaconnect.com.ng;
+	Wed, 26 Feb 2025 20:49:49 +0100
+X-Assp-ID: 9.qservers.net id-99356-09172
+X-Assp-Session: 119039D0 (mail 1)
+X-Assp-Envelope-From: bounces+34110939-88da-info=emmaconnect.com.ng@em8939.getcleva.com
+X-Assp-Intended-For: info@emmaconnect.com.ng
+X-Assp-Original-Subject: [Action Required] Verify your email
+X-Assp-Version: 2.8.2(24291) on 9.qservers.net
+X-Assp-Client-TLS: yes
+X-Assp-Server-TLS: yes
+X-Assp-Message-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-IP-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-Delay: delayed for 3m 14s; 26 Feb 2025 20:49:17 +0100
+X-ASSP-DKIMidentity: @getcleva.com
+X-Assp-Message-Score: -2 (DKIM pass)
+X-Assp-Message-Score: -1 (SPF pass)
+X-Assp-IP-Score: -1 (SPF pass)
+X-Original-Authentication-Results: 9.qservers.net; dkim=pass; spf=pass;
+	 dmarc=pass
+X-Assp-Message-Score: -1 (Bayesian Probability: 0.00000)
+X-Assp-DKIM: verified-OK
+Received: from wfbtbkbf.outbound-mail.sendgrid.net ([159.183.177.191]
+	 helo=wfbtbkbf.outbound-mail.sendgrid.net) by 9.qservers.net with
+	 SMTPS(TLSv1_3 TLS_AES_256_GCM_SHA384) (2.8.2); 26 Feb 2025 20:49:15
+	 +0100
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=getcleva.com;
+	h=content-type:from:mime-version:subject:to:cc:content-type:from:
+	subject:to;
+	s=s1; bh=4HnLf7h1c7oUQufi7foYwtowl1VnogVTZXYWJQG9BM0=;
+	b=QCSUgFpzi2a+IyUbZ98lgEGUh6D8Mgas4zd47cnatBbxECRff+D6T+78UsXz02rN5kZL
+	RgTr96bFmF1MxDhFpoHmLNyqZZQkPbXWqe8cPcFUezUIU5eEuVljEazCUZQeoJytuE0A3K
+	7dpO2M3+ySRvUNFnrTE/+CIrAuzDGTq6Ms9XOUrnK2Fiwyr7Z6b2NtBfyWKIJB9HCzNstR
+	ibNTIXLua7z7E4eshlVC5sNKztU2KavOn4OtPENa6NmXQoenNtS3EHsCAczp7j/zwHhBH9
+	idrosfDfbIQIqrj2kIB+mnE4FowVp48zYda48Lluu9t1xIBGa8E85g0aY8J/coQQ==
+Received: by recvd-5bbc5967db-486dn with SMTP id recvd-5bbc5967db-486dn-1-67BF6F7C-9
+	2025-02-26 19:46:04.159392724 +0000 UTC m=+8979884.268248192
+Received: from MzQxMTA5Mzk (unknown)
+	by geopod-ismtpd-9 (SG) with HTTP
+	id HjuGMDN4S7GCmiD1lTI1sA
+	Wed, 26 Feb 2025 19:46:04.155 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=6fec975d429de6713c62bd0dd212def5b9ccec8fff8927ea1f0bbbed5c0b
+Date: Wed, 26 Feb 2025 19:46:04 +0000 (UTC)
+From: Cleva <contact@getcleva.com>
+Mime-Version: 1.0
+Message-ID: <HjuGMDN4S7GCmiD1lTI1sA@geopod-ismtpd-9>
+Subject: [Action Required] Verify your email
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EAVXaSUYpAzogoeu6nTyiPbps+sZlZtIaZtv4qv4IpYCMkLhYo=2FHmccBVA?=
+ =?us-ascii?Q?Trec3NmxTnmAe8s1hlKogiXk+moF3QgMwgcdRmX?=
+ =?us-ascii?Q?xD+55W6EDEdPnvkjVhX9jDBkUBsaMH=2F8jOtFL8u?=
+ =?us-ascii?Q?Qo2MYdohy4O7GYoECEIxtzVoFyf4srRiIvEE3Fn?=
+ =?us-ascii?Q?r6P2OQGMAkOcnt6BNQahsKBsHu8bjB=2FfbBow57S?=
+ =?us-ascii?Q?6i=2FOJ19qiVO8GtJy+j8E2I=3D?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprDsPyUTnMagHRCjb?=
+ =?us-ascii?Q?=2F65GubldWPmEQAghpC6Fye1FC0jznSGSEi6t6S1?=
+ =?us-ascii?Q?VUYKpoAKGYoMfhlkjcQU+C+XIWT2HYqTCI9ROWw?=
+ =?us-ascii?Q?Gdtt0t=2FuUKR54olDzIsFIy7E8moOgsonwhHf0=2Ff?=
+ =?us-ascii?Q?Foe+8JRwmXA=2FHydjce?=
+To: info@emmaconnect.com.ng
+X-Entity-ID: u001.XDtDR2ulEQ409Sml8rzSUg==
+
+--6fec975d429de6713c62bd0dd212def5b9ccec8fff8927ea1f0bbbed5c0b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=us-ascii
+Mime-Version: 1.0
+
+Hi Emmanuel ,
+
+To verify your email address, please click the button below.
+
+Verify your email ( https://app.getcleva.com/auth/verify-token/info@emmacon=
+nect.com.ng/368317 )
+
+If you have any trouble with the button above, copy and paste the URL below=
+ in your browser.
+
+https://app.getcleva.com/auth/verify-token/info@emmaconnect.com.ng/368317 (=
+ https://app.getcleva.com/auth/verify-token/info@emmaconnect.com.ng/368317 =
+)
+
+If you have any questions or encounter any issues during the verification p=
+rocess, please do not hesitate to email us at contact@getcleva.com.
+
+Best regards,
+
+The Cleva Team
+--6fec975d429de6713c62bd0dd212def5b9ccec8fff8927ea1f0bbbed5c0b
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html lang=3D"en">
+  <head>
+    <meta charset=3D"UTF-8" />
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0" />
+    <title>Cleva Email Template</title>
+
+    <style>
+      body {
+        font-size: 12px;
+      }
+      p {
+        font-size: 12px;
+      }
+      .logo {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      .logo img {
+        max-width: 200px;
+      }
+      .content-container {
+        background-color: #fafafa;
+        padding: 30px 50px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        padding-bottom: 70px;
+        border: 1px solid #e7e7e7;
+      }
+      button {
+        text-align: center;
+        margin-top: 20px;
+        background-color: #ffbd59;
+        border-radius: 8px;
+        border: none;
+      }
+      button a {
+        display: inline-block;
+        color: #111111;
+        padding: 10px 20px;
+        text-decoration: none;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body
+    style=3D"
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    "
+  >
+    <table
+      cellpadding=3D"0"
+      cellspacing=3D"0"
+      width=3D"100%"
+      style=3D"max-width: 600px; margin: 0 auto"
+    >
+      <tr>
+        <td style=3D"padding: 20px 0; text-align: center">
+          <img
+            src=3D"https://cl-public-docs.s3.eu-west-1.amazonaws.com/Cleva_=
+black_background_short_1.jpg"
+            alt=3D"Cleva Logo"
+            width=3D"150"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table class=3D"content-container">
+            <tr>
+              <td>
+                <p>Hi Emmanuel ,</p>
+                <p>
+                  To verify your email address, please click the button bel=
+ow.
+                </p>
+              </td>
+            </tr>
+           =20
+          =20
+            <tr>
+              <td style=3D"text-align: center;">
+                <button style=3D"text-align: center;">
+                  <a href=3Dhttps://app.getcleva.com/auth/verify-token/info=
+@emmaconnect.com.ng/368317>Verify your email</a>
+                </button>
+              </td>
+            </tr>
+           =20
+             <tr>
+              <td>
+                  <p>
+                    If you have any trouble with the button above, copy and=
+ paste the URL below in your browser.   =20
+                </p>
+                <p>
+                    <a href=3Dhttps://app.getcleva.com/auth/verify-token/in=
+fo@emmaconnect.com.ng/368317 style=3D"color: #168de3"> https://app.getcleva=
+.com/auth/verify-token/info@emmaconnect.com.ng/368317 </a>
+                </p>
+           =20
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <p>
+                  If you have any questions or encounter any issues during =
+the
+                  verification process, please do not hesitate to email us =
+at
+                  contact@getcleva.com.
+                </p>
+                <p style=3D"margin-bottom: 0px">Best regards,</p>
+                <p style=3D"margin-top: 5px">The Cleva Team</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+    </table>
+  <img src=3D"https://u34110939.ct.sendgrid.net/wf/open?upn=3Du001.DhMCtNnx=
+b0lSp5axsiqrbl1I3bvodDbtAJ9RZymIdaHd6TJWpmKHl-2FRdB2Dc72JtMndiUVUslpaQ5d46r=
+ipxyWRrHbtOQ1g6rQgGIDSm8uKvAE32eWvtofDw3p4VBauzrfw3lUtRGDJtQK1kzqKsjDCeREuv=
+vb-2Fa7YwuLpSiYcvq0VQFtFVfj2GNlEn0uttZWeF2zUkfAm8QCgZbFBk-2FFp9qozqT00HKsoR=
+6wrazcZz3zHdKXURbhNFa9mMx3OcAcOCSFB3fJrOZQOLductLBDPPbYpFthaBGrtM3WFB2xRglN=
+aZ4ZUsZRUzA2DCySTn8jN-2FgMX5DQtT2WefszgmRA1h9oKuW1RcB6Lq8b1xzME-3D" alt=3D"=
+" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !important;widt=
+h:1px !important;border-width:0 !important;margin-top:0 !important;margin-b=
+ottom:0 !important;margin-right:0 !important;margin-left:0 !important;paddi=
+ng-top:0 !important;padding-bottom:0 !important;padding-right:0 !important;=
+padding-left:0 !important;"/></body>
+</html>
+--6fec975d429de6713c62bd0dd212def5b9ccec8fff8927ea1f0bbbed5c0b--

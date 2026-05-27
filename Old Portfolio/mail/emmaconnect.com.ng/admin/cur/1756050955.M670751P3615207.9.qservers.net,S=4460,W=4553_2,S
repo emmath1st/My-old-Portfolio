@@ -1,0 +1,93 @@
+Return-Path: <dreams15013@gmail.com>
+Delivered-To: admin@emmaconnect.com.ng
+Received: from 9.qservers.net
+	by 9.qservers.net with LMTP
+	id cOW+Jws2q2jnKTcA9O+Duw
+	(envelope-from <dreams15013@gmail.com>)
+	for <admin@emmaconnect.com.ng>; Sun, 24 Aug 2025 16:55:55 +0100
+Return-path: <dreams15013@gmail.com>
+Envelope-to: admin@emmaconnect.com.ng
+Delivery-date: Sun, 24 Aug 2025 16:55:55 +0100
+Received: from [127.0.0.1] (port=41384 helo=mail-vk1-f175.google.com - 209.85.221.175 -)
+	by 9.qservers.net with esmtps  (TLS1.3) tls TLS_AES_256_GCM_SHA384
+	(Exim 4.98.2)
+	(envelope-from <dreams15013@gmail.com>)
+	id 1uqD4V-0000000FAWx-14XY
+	for admin@emmaconnect.com.ng;
+	Sun, 24 Aug 2025 16:55:55 +0100
+X-Assp-ID: 9.qservers.net id-50954-09898
+X-Assp-Session: 7FE08A2D6548 (mail 1)
+X-Assp-Envelope-From: dreams15013@gmail.com
+X-Assp-Intended-For: admin@emmaconnect.com.ng
+X-Assp-Original-Subject: Testing
+X-Assp-Version: 2.8.2(24291) on 9.qservers.net
+X-Assp-Client-TLS: yes
+X-Assp-Server-TLS: yes
+X-Assp-Message-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-IP-Score: -2 (SSL-TLS-connection-OK)
+X-Assp-Delay: not delayed (gripvalue low: 0.25); 24 Aug 2025 16:55:55
+	 +0100
+X-Assp-Message-Score: -2 (DKIMpass)
+X-Original-Authentication-Results: 9.qservers.net; dkim=pass;
+	 dmarc=pass
+X-Assp-Whitelisted: Yes
+X-Assp-DKIM: not verified
+Received: from mail-vk1-f175.google.com ([209.85.221.175] helo=mail-vk1-f175.google.com)
+	 by 9.qservers.net with SMTPS(TLSv1_3 TLS_AES_256_GCM_SHA384) (2.8.2);
+	 24 Aug 2025 16:55:54 +0100
+Received: by mail-vk1-f175.google.com with SMTP id 71dfb90a1353d-53b17534eeeso1394312e0c.3
+        for <admin@emmaconnect.com.ng>; Sun, 24 Aug 2025 08:55:57 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1756050956; x=1756655756; darn=emmaconnect.com.ng;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=kAs9MiT+ifj/0wvYIUazCvF1RWUidP10zit7DfPs8AQ=;
+        b=Rva80xLeNb5/HEdLo3TlJPUzw6rZMP3SofQ3wBHRcGbhgOjpUdy4yO4Bjs8sdH47hp
+         kMPuChQ4AxUz94d+HkpEn0WB/j4PoRLMCuqdLKJSmVRZxu3V7djkGfql/IhKtUzJyHvE
+         4rvMbgpWZq6e4I7FPRyG6TfMzcsljwrAmQk2iuSoM0ndHraLWv65dqz0o7bUjjemftIv
+         LY3bab/fSTgVI1WRjhXTSJoExCLieryFvZ1jkroFV1hwuoQxleuWkYRmCkDrB7Qjsqz0
+         xS7jNBvPsX1KTEsu65s3WUCKuXSw9mqi+E/IBv19Sit+UNTNTgaiM9Uh+zyHocO0z85O
+         T03w==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1756050956; x=1756655756;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=kAs9MiT+ifj/0wvYIUazCvF1RWUidP10zit7DfPs8AQ=;
+        b=LnishL9gq6rfm82kyESa5lgQ88YgjyStd4FubNuWbez7r84r5Vj1eFRZVpy4StGluJ
+         Bh71klwwKw/G3Y8JHCaHMnSr6nJ6uCyiFNvzZkbBH3lsupCyhBJWhS9jfbOLz+sqbKb/
+         kBEcZ+bcuTvHi60FV8IsmBjSVzPRp9OWtS0vVXpLHDC8L8ykldLNCpKj2wVLQOsNXUkB
+         3iVcAh6daSojqLgSyhXKHwUj5T65x+ktcXOFFFyO/gRP3fi4BRGnLutHLhVil9A3pMHm
+         qYiv1fsD88cm4eCzbWwzXhC7OeX24M530MF00iBK7qI25AUbqyRGhIetARCDAshUqTzm
+         lVaA==
+X-Gm-Message-State: AOJu0Yzf7qcpktn9gXvqB/r/04fcaIm5aEl1BY3FVF+jSxnwOGWkFGAe
+	9mWcmjgRDjX00CEDMv30bGwjBO/EAgqoRY5SaExReKEHAP7u+E/myRXPt8wrEexqP8z+pdhNh0x
+	TSItuK3sgcAEAJc6A469q7UDKJCyYok8OyXq209ie
+X-Gm-Gg: ASbGncuzJPgTkle3VCVhhUtf+JW6EDR+GEXBMmJGF+plIVjtP5ANNCvgReclkcA00Uv
+	WLkXeKicb85DDyyZem7GtZqs0/yzdyaXG8K5KVkfJrr+kvl1LY7xEHvWrpX2I3jY29N4JgepTMC
+	E84b/7+L3mgoI44d2X9rRSkLu9lhEF0Ytzw9d7Z9sB9YypBHpxvtg9UpjpRqzYrUyd9X2aFQDnu
+	z8SJ+sJzg==
+X-Google-Smtp-Source: AGHT+IEI+Fd9epRNBJ2hLVq/m6Onykm3dp5o+7rhgc0eSK7X4A1yawF0fTThr/wU/135UcpEHg6JXPLZPOTYWFiuns8=
+X-Received: by 2002:a05:6122:2086:b0:539:2a2c:6efe with SMTP id
+ 71dfb90a1353d-53c8a2d9136mr2547615e0c.4.1756050956278; Sun, 24 Aug 2025
+ 08:55:56 -0700 (PDT)
+MIME-Version: 1.0
+From: Emmanuel Enyovwore <dreams15013@gmail.com>
+Date: Sun, 24 Aug 2025 16:55:45 +0100
+X-Gm-Features: Ac12FXzGAMVjxJ0wO8Db0RC6PTGXp1ri76vftlERFWti3ARfKsnch16CgrDCvhc
+Message-ID: <CA+H5Fe9honv3sBeD2n_CA--O9Jx9h+VjZoYg_whJkXXp6Zt7Yw@mail.gmail.com>
+Subject: Testing
+To: admin@emmaconnect.com.ng
+Content-Type: multipart/alternative; boundary="00000000000074e865063d1e7954"
+
+--00000000000074e865063d1e7954
+Content-Type: text/plain; charset="UTF-8"
+
+Testing
+
+--00000000000074e865063d1e7954
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Testing=C2=A0
+
+--00000000000074e865063d1e7954--

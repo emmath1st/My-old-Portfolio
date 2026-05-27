@@ -1,0 +1,95 @@
+Return-Path: <>
+Delivered-To: emmaconn@9.qservers.net
+Received: from 9.qservers.net
+	by 9.qservers.net with LMTP
+	id oHScOlHFqWiN8h4A9O+Duw
+	(envelope-from <>)
+	for <emmaconn@9.qservers.net>; Sat, 23 Aug 2025 14:42:41 +0100
+Return-path: <>
+Envelope-to: emmaconn@9.qservers.net
+Delivery-date: Sat, 23 Aug 2025 14:42:42 +0100
+Received: from mailnull by 9.qservers.net with local (Exim 4.98.2)
+	id 1upoW1-00000008Xyw-3tz2
+	for emmaconn@9.qservers.net;
+	Sat, 23 Aug 2025 14:42:41 +0100
+X-Failed-Recipients: drems15013@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@9.qservers.net>
+To: emmaconn@9.qservers.net
+References: <E1upoW1-00000008Xyd-33Ll@9.qservers.net>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1755956561-eximdsn-1550270733
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1upoW1-00000008Xyw-3tz2@9.qservers.net>
+Date: Sat, 23 Aug 2025 14:42:41 +0100
+
+--1755956561-eximdsn-1550270733
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  drems15013@gmail.com
+    host gmail-smtp-in.l.google.com [142.250.113.27]
+    SMTP error from remote mail server after RCPT TO:<drems15013@gmail.com>:
+    550-5.1.1 The email account that you tried to reach does not exist. Please try
+    550-5.1.1 double-checking the recipient's email address for typos or
+    550-5.1.1 unnecessary spaces. For more information, go to
+    550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 5614622812f47-437967d7a2csi347256b6e.92 - gsmtp
+
+--1755956561-eximdsn-1550270733
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; 9.qservers.net
+
+Action: failed
+Final-Recipient: rfc822;drems15013@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; gmail-smtp-in.l.google.com
+Diagnostic-Code: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try
+ 550-5.1.1 double-checking the recipient's email address for typos or
+ 550-5.1.1 unnecessary spaces. For more information, go to
+ 550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 5614622812f47-437967d7a2csi347256b6e.92 - gsmtp
+
+--1755956561-eximdsn-1550270733
+Content-type: message/rfc822
+
+Return-path: <emmaconn@9.qservers.net>
+Received: from emmaconn by 9.qservers.net with local (Exim 4.98.2)
+	(envelope-from <emmaconn@9.qservers.net>)
+	id 1upoW1-00000008Xyd-33Ll
+	for drems15013@gmail.com;
+	Sat, 23 Aug 2025 14:42:41 +0100
+To: drems15013@gmail.com
+Subject: =?UTF-8?B?TmV3IEluc3RhbGxhdGlvbiBvZiBXb3JkUHJlc3M=?=
+X-PHP-Originating-Script: 0:mail_functions.php
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+From: Softaculous <devnull@sourcedns.com>
+Reply-To: devnull@sourcedns.com
+X-Mailer: PHP/8.4.10
+Message-Id: <E1upoW1-00000008Xyd-33Ll@9.qservers.net>
+Date: Sat, 23 Aug 2025 14:42:41 +0100
+
+A new installation of WordPress 6.8.2 has been completed. The details of the installation are shown below:
+Path : /home/emmaconn/public_html
+URL : https://emmaconnect.com.ng
+Admin URL : https://emmaconnect.com.ng/wp-admin/
+Admin Username : admin
+Admin Password : ********
+Admin Email: admin@emmaconnect.com.ng
+MySQL Database : emmaconn_wp630
+MySQL DB User : emmaconn_wp630
+MySQL DB Host : localhost
+MySQL DB Password : ********
+Update Notification : Enabled
+Auto Upgrade : Disabled
+Automated Backups : Disabled
+Time of Installation : August 23, 2025, 2:42 pm
+
+If you wish to unsubscribe from such emails, go to your Control Panel -> Softaculous -> Email Settings
+
+
+--1755956561-eximdsn-1550270733--

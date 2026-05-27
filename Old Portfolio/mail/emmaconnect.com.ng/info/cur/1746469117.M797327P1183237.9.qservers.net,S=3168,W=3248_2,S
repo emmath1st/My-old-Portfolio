@@ -1,0 +1,80 @@
+Return-Path: <>
+Delivered-To: info@emmaconnect.com.ng
+Received: from 9.qservers.net
+	by 9.qservers.net with LMTP
+	id 2Dp9Lv0AGWgFDhIA9O+Duw
+	(envelope-from <>)
+	for <info@emmaconnect.com.ng>; Mon, 05 May 2025 19:18:37 +0100
+Return-path: <>
+Envelope-to: info@emmaconnect.com.ng
+Delivery-date: Mon, 05 May 2025 19:18:37 +0100
+Received: from mailnull by 9.qservers.net with local (Exim 4.98.1)
+	id 1uC0Oj-000000050AJ-2S7m
+	for info@emmaconnect.com.ng;
+	Mon, 05 May 2025 19:18:37 +0100
+X-Failed-Recipients: emmadrams15012@gmail.com
+Auto-Submitted: auto-replied
+From: Mail Delivery System <Mailer-Daemon@9.qservers.net>
+To: info@emmaconnect.com.ng
+References: <Mime4j.0.d86ca55ae23493c5.196a1abcd1c@imap.gmail.com>
+Content-Type: multipart/report; report-type=delivery-status; boundary=1746469117-eximdsn-727266049
+MIME-Version: 1.0
+Subject: Mail delivery failed: returning message to sender
+Message-Id: <E1uC0Oj-000000050AJ-2S7m@9.qservers.net>
+Date: Mon, 05 May 2025 19:18:37 +0100
+
+--1746469117-eximdsn-727266049
+Content-type: text/plain; charset=us-ascii
+
+This message was created automatically by mail delivery software.
+
+A message that you sent could not be delivered to one or more of its
+recipients. This is a permanent error. The following address(es) failed:
+
+  emmadrams15012@gmail.com
+    host gmail-smtp-in.l.google.com [142.251.186.26]
+    SMTP error from remote mail server after RCPT TO:<emmadrams15012@gmail.com>:
+    550-5.1.1 The email account that you tried to reach does not exist. Please try
+    550-5.1.1 double-checking the recipient's email address for typos or
+    550-5.1.1 unnecessary spaces. For more information, go to
+    550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-2daa0e40f14si5614916fac.55 - gsmtp
+
+--1746469117-eximdsn-727266049
+Content-type: message/delivery-status
+
+Reporting-MTA: dns; 9.qservers.net
+
+Action: failed
+Final-Recipient: rfc822;emmadrams15012@gmail.com
+Status: 5.0.0
+Remote-MTA: dns; gmail-smtp-in.l.google.com
+Diagnostic-Code: smtp; 550-5.1.1 The email account that you tried to reach does not exist. Please try
+ 550-5.1.1 double-checking the recipient's email address for typos or
+ 550-5.1.1 unnecessary spaces. For more information, go to
+ 550 5.1.1  https://support.google.com/mail/?p=NoSuchUser 586e51a60fabf-2daa0e40f14si5614916fac.55 - gsmtp
+
+--1746469117-eximdsn-727266049
+Content-type: message/rfc822
+
+Return-path: <info@emmaconnect.com.ng>
+Received: from [105.113.99.189] (port=23800 helo=localhost)
+	by 9.qservers.net with esmtpsa  (TLS1.2) tls TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+	(Exim 4.98.1)
+	(envelope-from <info@emmaconnect.com.ng>)
+	id 1uC0Og-000000050A5-2J5L
+	for emmadrams15012@gmail.com;
+	Mon, 05 May 2025 19:18:37 +0100
+MIME-Version: 1.0
+Subject: Hhh
+Date: Mon, 5 May 2025 19:15:57 +0100
+To: emmadrams15012@gmail.com
+From: Emmanuel Enyovwore Okiemute <info@emmaconnect.com.ng>
+Message-ID: <Mime4j.0.d86ca55ae23493c5.196a1abcd1c@imap.gmail.com>
+Gmail-Client-Draft-ID: msg-a:r-5264817081154615090
+Gmail-Client-Draft-Thread-ID: thread-a:r-6939909039347127174
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: base64
+
+SGhoaA==
+
+--1746469117-eximdsn-727266049--
